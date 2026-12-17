@@ -1,10 +1,8 @@
 name: University Website CI
-
 on:
   push:
     branches: [main]
   workflow_dispatch:
-
 jobs:
   build:
     name: Build and Validate
@@ -21,7 +19,6 @@ jobs:
           grep -qi "<html" index.html
           grep -qi "</html>" index.html
           echo "Basic HTML structure is valid"
-
   test:
     name: Run Website Tests
     needs: build
